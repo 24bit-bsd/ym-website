@@ -1450,3 +1450,15 @@ body.no-scroll { overflow: hidden; }
 .topic input:checked + .topic-card .topic-ic { background: linear-gradient(135deg, #e8c75a, #d4af37); }
 .topic input:checked + .topic-card .topic-ic .i { stroke: var(--petrol-dk); }
 .topic input:focus-visible + .topic-card { outline: 3px solid var(--petrol); outline-offset: 3px; }
+
+/* Ölgeflüster: Tropfenform in Petrol statt runder Gold-Kreise */
+.page-oils .text-fig--cutout::before,
+.page-oils .section--cta .cta-panel::after,
+.page-oils .cta-panel--aside::after {
+  border-radius: 50% 0 50% 50%; /* Tropfen: Spitze oben rechts */
+  rotate: -45deg;
+  background: radial-gradient(circle at 35% 30%, #3f7f93, var(--petrol) 55%, var(--petrol-dk));
+}
+.page-oils .text-fig--cutout::before { opacity: .92; transform-origin: center; translate: 0 -50%; transform: none; }
+.page-oils .section--cta .cta-panel::after { background: rgba(212, 175, 55, 0.16); }
+.page-oils .cta-panel--aside::after { background: rgba(212, 175, 55, 0.16); }
