@@ -1462,3 +1462,18 @@ body.no-scroll { overflow: hidden; }
 .page-oils .text-fig--cutout::before { opacity: .92; transform-origin: center; translate: 0 -50%; transform: none; }
 .page-oils .section--cta .cta-panel::after { background: rgba(212, 175, 55, 0.16); }
 .page-oils .cta-panel--aside::after { background: rgba(212, 175, 55, 0.16); }
+
+/* Kontaktformular: Bestätigung ersetzt das Formular, Fehlerhinweis als Box */
+.form-status.err { padding: 14px 18px; border-radius: 14px; background: #fdecec; border: 1px solid #f3b9b9; }
+.contact-form.is-sent > .form-title, .contact-form.is-sent > .form { display: none; }
+.contact-form.is-sent { background: linear-gradient(135deg, var(--petrol-dk) 0%, var(--petrol) 60%, var(--petrol-cd) 100%); color: #fff; }
+.form-success { display: grid; justify-items: center; align-content: center; gap: 18px; min-height: 420px; text-align: center; }
+.form-success[hidden] { display: none; }
+.form-success:focus { outline: none; }
+.form-success-ic { display: grid; place-items: center; width: 96px; height: 96px; border-radius: 50%; background: var(--accent); color: var(--petrol-dk); animation: form-pop .5s var(--ease) both; }
+.form-success-ic .i { width: 48px; height: 48px; }
+.form-success-title { margin: 0; color: #fff; font-size: clamp(1.8rem, 4vw, 2.8rem); line-height: 1.15; }
+.form-success-text { margin: 0; max-width: 40ch; font-size: 1.125rem; color: #dde7ea; }
+@keyframes form-pop { from { transform: scale(.5); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .form-success-ic { animation: none; } }
+.form-success-text { white-space: pre-line; }

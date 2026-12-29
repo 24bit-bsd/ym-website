@@ -313,6 +313,18 @@
       if (radio) radio.checked = true;
     }
 
+    /* Erfolg: die Bestätigung ersetzt das ganze Formular */
+    var card = form.parentNode;
+    var done = card.querySelector('.form-success');
+    function showDone(on) {
+      if (!done) return;
+      done.hidden = !on;
+      card.classList.toggle('is-sent', on);
+      card.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+      if (on) done.focus({ preventScroll: true });
+    }
+    if (done) done.querySelector('.form-again').addEventListener('click', function () { showDone(false); });
+
     function say(msg, cls) { status.textContent = msg; status.className = 'form-status ' + (cls || ''); }
 
     form.addEventListener('submit', function (e) {
@@ -336,7 +348,7 @@
       fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
         .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
         .then(function (j) {
-          if (j && j.ok) { form.reset(); form.classList.remove('was-validated'); say(form.getAttribute('data-ok'), 'ok'); }
+          if (j && j.ok) { form.reset(); form.classList.remove('was-validated'); if (done) { say(''); showDone(true); } else { say(form.getAttribute('data-ok'), 'ok'); } }
           else { say(form.getAttribute('data-err'), 'err'); }
           loadToken();
         })
