@@ -1065,11 +1065,17 @@ def r_contact(ctx, sec):
     return wrap(sec, bento + card)
 
 
+def ext_links(html_text):
+    """[Text](https://…) in Tabellenzellen der Rechtsseiten -> externer Link (nur https)."""
+    return re.sub(r"\[([^\]<>]+)\]\((https://[^)\s<>]+)\)",
+                  r'<a href="\2" target="_blank" rel="noopener">\1</a>', html_text)
+
+
 def r_legal(ctx, sec):
     table = ""
     if sec.get("table"):
         table = '<dl class="kv">' + "".join(
-            f"<div><dt>{rich(k)}</dt><dd>{rich(v)}</dd></div>" for k, v in sec["table"]
+            f"<div><dt>{rich(k)}</dt><dd>{ext_links(rich(v))}</dd></div>" for k, v in sec["table"]
         ) + "</dl>"
     out = ""
     for b in sec.get("blocks", []):
