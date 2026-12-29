@@ -12,7 +12,7 @@
       "buttons": [
         {
           "label": "Jetzt anmelden",
-          "href": "page:contact",
+          "href": "page:contact?thema=retreat",
           "style": "primary"
         },
         {
@@ -105,7 +105,7 @@
           "badge": "Anmeldung bis 28.02.",
           "cta": {
             "label": "Jetzt anmelden",
-            "href": "page:contact",
+            "href": "page:contact?thema=retreat",
             "style": "primary"
           }
         }

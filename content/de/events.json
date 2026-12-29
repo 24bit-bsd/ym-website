@@ -41,7 +41,7 @@
           "month": "2027",
           "title": "Jährliches Yoga-Retreat",
           "text": "Dein Wochenende mit Yoga, Meditation und Achtsamkeit in einem entspannten und angenehmen Ambiente. Maximal 10 Teilnehmende. Termine werden rechtzeitig bekanntgegeben.",
-          "href": "page:contact",
+          "href": "page:contact?thema=retreat",
           "cta": "Ich habe Interesse"
         }
       ]
@@ -54,7 +54,7 @@
       "buttons": [
         {
           "label": "Anfrage senden",
-          "href": "mailto:flow@momente.yoga",
+          "href": "page:contact?thema=retreat",
           "style": "primary"
         }
       ]

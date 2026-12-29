@@ -87,7 +87,7 @@
       "buttons": [
         {
           "label": "Jetzt anfragen",
-          "href": "page:contact",
+          "href": "page:contact?thema=firma",
           "style": "primary"
         }
       ]

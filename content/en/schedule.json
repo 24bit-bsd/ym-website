@@ -49,7 +49,7 @@
           ],
           "place": "Breslauer Str. 21, Coburg",
           "text": "Weekly\nDrop-in",
-          "href": "page:contact",
+          "href": "page:contact?thema=kurse",
           "cta": "Join in"
         },
         {
@@ -63,7 +63,7 @@
             }
           ],
           "text": "Drop-in",
-          "href": "page:contact",
+          "href": "page:contact?thema=kurse",
           "cta": "Join in"
         }
       ]

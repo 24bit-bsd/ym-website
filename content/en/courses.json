@@ -77,7 +77,7 @@
       "buttons": [
         {
           "label": "Request a trial class",
-          "href": "page:contact",
+          "href": "page:contact?thema=probestunde",
           "style": "primary"
         },
         {

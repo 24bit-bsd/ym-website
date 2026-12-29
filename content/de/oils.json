@@ -95,7 +95,7 @@
       "buttons": [
         {
           "label": "Jetzt zusammenarbeiten",
-          "href": "page:contact",
+          "href": "page:contact?thema=oele",
           "style": "primary"
         }
       ]
@@ -119,7 +119,7 @@
       "buttons": [
         {
           "label": "Lass uns sprechen",
-          "href": "page:contact",
+          "href": "page:contact?thema=oele",
           "style": "primary"
         }
       ],
@@ -150,7 +150,7 @@
       "buttons": [
         {
           "label": "Jetzt buchen",
-          "href": "page:contact",
+          "href": "page:contact?thema=oele",
           "style": "primary"
         }
       ],

@@ -11,7 +11,7 @@
       "buttons": [
         {
           "label": "Probestunde anfragen",
-          "href": "page:contact",
+          "href": "page:contact?thema=probestunde",
           "style": "primary"
         },
         {
@@ -61,7 +61,7 @@
       "buttons": [
         {
           "label": "Probestunde anfragen",
-          "href": "page:contact",
+          "href": "page:contact?thema=probestunde",
           "style": "primary"
         },
         {

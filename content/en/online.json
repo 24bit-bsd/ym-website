@@ -63,7 +63,7 @@
       "buttons": [
         {
           "label": "Request a place",
-          "href": "page:contact",
+          "href": "page:contact?thema=kurse",
           "style": "primary"
         }
       ]

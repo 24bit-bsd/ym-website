@@ -12,7 +12,7 @@
       "buttons": [
         {
           "label": "Sign up now",
-          "href": "page:contact",
+          "href": "page:contact?thema=retreat",
           "style": "primary"
         },
         {
@@ -105,7 +105,7 @@
           "badge": "Sign up by 28 Feb",
           "cta": {
             "label": "Sign up now",
-            "href": "page:contact",
+            "href": "page:contact?thema=retreat",
             "style": "primary"
           }
         }

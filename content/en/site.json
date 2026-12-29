@@ -75,7 +75,7 @@
         "cta": {
           "text": "New to yoga? Start with your personal trial class.",
           "label": "Request a Trial Class",
-          "href": "page:contact"
+          "href": "page:contact?thema=probestunde"
         }
       }
     },

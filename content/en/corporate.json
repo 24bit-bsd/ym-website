@@ -87,7 +87,7 @@
       "buttons": [
         {
           "label": "Inquire now",
-          "href": "page:contact",
+          "href": "page:contact?thema=firma",
           "style": "primary"
         }
       ]

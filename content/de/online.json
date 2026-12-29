@@ -63,7 +63,7 @@
       "buttons": [
         {
           "label": "Kursplatz anfragen",
-          "href": "page:contact",
+          "href": "page:contact?thema=kurse",
           "style": "primary"
         }
       ]
