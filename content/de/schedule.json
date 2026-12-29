@@ -70,6 +70,16 @@
     },
     {
       "type": "text",
+      "id": "ablauf",
+      "eyebrow": "So laufen die Stunden",
+      "title": "Abwechslungsreich und für alle.",
+      "paragraphs": [
+        "Die Stunden orientieren sich an den Bedürfnissen der Teilnehmenden und wechseln zwischen fließenden Vinyasa-Einheiten, Deep Stretch, Yin und Faszienyoga.",
+        "Sie sind für Einsteiger:innen und Fortgeschrittene gleichermaßen geeignet. Hilfsmittel wie Bolster, Blöcke und Gurte kommen jeweils zum Einsatz."
+      ]
+    },
+    {
+      "type": "text",
       "id": "wellpass",
       "eyebrow": "EGYM Wellpass",
       "title": "Mit Wellpass auf die Matte.",
@@ -87,16 +97,6 @@
           "href": "page:contact?thema=kurse",
           "style": "primary"
         }
-      ]
-    },
-    {
-      "type": "text",
-      "id": "ablauf",
-      "eyebrow": "So laufen die Stunden",
-      "title": "Abwechslungsreich und für alle.",
-      "paragraphs": [
-        "Die Stunden orientieren sich an den Bedürfnissen der Teilnehmenden und wechseln zwischen fließenden Vinyasa-Einheiten, Deep Stretch, Yin und Faszienyoga.",
-        "Sie sind für Einsteiger:innen und Fortgeschrittene gleichermaßen geeignet. Hilfsmittel wie Bolster, Blöcke und Gurte kommen jeweils zum Einsatz."
       ]
     },
     {

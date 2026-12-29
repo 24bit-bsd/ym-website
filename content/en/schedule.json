@@ -70,6 +70,16 @@
     },
     {
       "type": "text",
+      "id": "ablauf",
+      "eyebrow": "How the classes work",
+      "title": "Varied and for everyone.",
+      "paragraphs": [
+        "The classes are based on the needs of the participants and alternate between flowing vinyasa sessions, deep stretch, yin and fascia yoga.",
+        "They suit beginners and advanced practitioners alike. Props such as bolsters, blocks and straps are used in every class."
+      ]
+    },
+    {
+      "type": "text",
       "id": "wellpass",
       "eyebrow": "EGYM Wellpass",
       "title": "Join with Wellpass.",
@@ -87,16 +97,6 @@
           "href": "page:contact?thema=kurse",
           "style": "primary"
         }
-      ]
-    },
-    {
-      "type": "text",
-      "id": "ablauf",
-      "eyebrow": "How the classes work",
-      "title": "Varied and for everyone.",
-      "paragraphs": [
-        "The classes are based on the needs of the participants and alternate between flowing vinyasa sessions, deep stretch, yin and fascia yoga.",
-        "They suit beginners and advanced practitioners alike. Props such as bolsters, blocks and straps are used in every class."
       ]
     },
     {
