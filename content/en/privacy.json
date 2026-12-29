@@ -152,11 +152,12 @@
           ]
         },
         {
-          "h": "Retreat registration via Jotform",
+          "h": "Course & event booking via Jotform",
           "level": 3,
           "p": [
-            "For registration for the yoga retreat we use a form from the provider Jotform (Jotform Inc., 4 Embarcadero Center, Suite 780, San Francisco, CA 94105, USA). The form is only loaded when you click “Register now”. A connection to Jotform's servers is then established, and what you enter in the form (for example name, contact details, payment details) is transmitted directly to Jotform and processed there.",
-            "The legal basis is performance of a contract or pre-contractual measures (Art. 6(1)(b) GDPR). Where data is transferred to the USA, this is done on the basis of the EU Commission's standard contractual clauses or an adequacy decision. You can find more details in Jotform's privacy policy."
+            "For booking courses and events we use a form from the provider Jotform (Jotform Inc., 4 Embarcadero Center, Suite 780, San Francisco, CA 94105, USA). The form is only loaded when you click “Register now”. A connection to Jotform's servers is then established, and what you enter in the form (for example name, contact details, payment details) is transmitted directly to Jotform and processed there.",
+            "The legal basis is performance of a contract or pre-contractual measures (Art. 6(1)(b) GDPR). Where data is transferred to the USA, this is done on the basis of the EU Commission's standard contractual clauses or an adequacy decision. You can find more details in Jotform's privacy policy.",
+            "Payment is made by bank transfer or PayPal. For a bank transfer, the data required for the payment (for example name, bank details, amount and reference) is processed by the banks involved. For payment via PayPal, the data required to process the payment is transmitted to PayPal (Europe) S.à r.l. et Cie, S.C.A., 22–24 Boulevard Royal, L-2449 Luxembourg. PayPal processes this data under its own responsibility; this may also involve transfers to countries outside the EU. The legal basis is Art. 6(1)(b) GDPR. You can find more details in PayPal's privacy policy."
           ]
         },
         {

@@ -61,16 +61,20 @@
     },
     {
       "type": "cta",
-      "eyebrow": "New in Advent",
-      "title": "Yoga in Advent: Fragrant Time Out",
+      "eyebrow": "New event",
+      "title": "Fragrant Time Out",
       "facts": [
         {
           "icon": "cal",
-          "label": "Saturday, 5 December 2026"
+          "label": "Saturday, 6 March 2027"
         },
         {
           "icon": "pin",
           "label": "Rostscheune, Bamberg"
+        },
+        {
+          "icon": "clock",
+          "label": "Sign up by 28 Feb"
         },
         {
           "icon": "coins",
@@ -78,7 +82,7 @@
           "price": true
         }
       ],
-      "text": "Two hours of self-care before Christmas: gentle yoga, face yoga, conscious breathing and essential oils. For all levels.",
+      "text": "Two hours of self-care for you: gentle yoga, face yoga, conscious breathing and essential oils. For all levels.",
       "buttons": [
         {
           "label": "To the Event & Sign-up",

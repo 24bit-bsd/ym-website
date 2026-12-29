@@ -1,14 +1,14 @@
 {
   "id": "advent",
-  "slug": "events/yoga-im-advent",
-  "title": "Yoga im Advent: Duftende Auszeit, 5.12.2026 | Yoga Momente",
-  "description": "Yoga im Advent am 5. Dezember 2026 in Bamberg: zwei Stunden Selfcare mit sanftem Yoga, Gesichtsyoga, Atmung und ätherischen Ölen, 49 €.",
+  "slug": "events/duftende-auszeit",
+  "title": "Duftende Auszeit, 6.3.2027 | Yoga Momente",
+  "description": "Duftende Auszeit am 6. März 2027 in Bamberg: zwei Stunden Selfcare mit sanftem Yoga, Gesichtsyoga, Atmung und ätherischen Ölen, 49 €.",
   "sections": [
     {
       "type": "hero",
       "image": "assets/img/advent-steine.jpg",
-      "title": "Yoga im Advent",
-      "lead": "Duftende Auszeit: Selfcare in der Vorweihnachtszeit.",
+      "title": "Duftende Auszeit",
+      "lead": "Finde deine Balance: Selfcare mit Yoga und ätherischen Ölen.",
       "buttons": [
         {
           "label": "Jetzt anmelden",
@@ -24,7 +24,7 @@
       "facts": [
         {
           "icon": "cal",
-          "label": "Samstag, 5. Dezember 2026"
+          "label": "Samstag, 6. März 2027"
         },
         {
           "icon": "clock",
@@ -39,7 +39,7 @@
     {
       "type": "text",
       "id": "auszeit",
-      "eyebrow": "Duftende Auszeit",
+      "eyebrow": "Deine Auszeit",
       "title": "Zwei Stunden nur für dich.",
       "paragraphs": [
         "Gönn dir zwei Stunden voller Entspannung, Achtsamkeit und Wohlbefinden. Mit sanftem Yoga, entspannendem Gesichtsyoga, bewusster Atmung und den wohltuenden Düften ätherischer Öle findest du Ruhe, tankst neue Energie und kommst ganz bei dir selbst an.",
@@ -72,14 +72,14 @@
     {
       "type": "pricing",
       "id": "infos",
-      "title": "Dein Platz im Advent",
+      "title": "Dein Platz",
       "items": [
         {
-          "name": "Yoga im Advent: Duftende Auszeit",
+          "name": "Duftende Auszeit",
           "facts": [
             {
               "icon": "cal",
-              "label": "Sa, 5. Dezember 2026"
+              "label": "Sa, 6. März 2027"
             },
             {
               "icon": "clock",
@@ -102,7 +102,7 @@
             "Für alle Level geeignet"
           ],
           "featured": true,
-          "badge": "Anmeldung bis 30.11.",
+          "badge": "Anmeldung bis 28.02.",
           "cta": {
             "label": "Jetzt anmelden",
             "href": "page:contact",

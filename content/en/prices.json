@@ -13,7 +13,7 @@
       "type": "pricing",
       "id": "kurspreise",
       "title": "Prices",
-      "footnote": "All prices are gross, including statutory VAT, and per person.",
+      "footnote": "All prices per person. No VAT is charged in accordance with § 19 UStG (German VAT Act).",
       "items": [
         {
           "name": "Personal Yoga with Susanne",

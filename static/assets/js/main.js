@@ -273,7 +273,14 @@
     Object.keys(map).forEach(function (id) { spy.observe(d.getElementById(id)); });
   }
 
-  /* E-Mail: Anzeige „name[at]domain“; die echte mailto:-Adresse wird erst bei Interaktion gesetzt (Spam-Schutz) */
+  /* E-Mail: im HTML-Quelltext steht „name[at]domain“; das sichtbare @ setzt erst dieses Skript (Spam-Schutz) */
+  var mailText = /([\w.+-]+)(?:\[at\]|\(at\))([\w-]+(?:\.[\w-]+)+)/g;
+  var walker = d.createTreeWalker(d.body, NodeFilter.SHOW_TEXT);
+  for (var node = walker.nextNode(); node; node = walker.nextNode()) {
+    var shown = node.nodeValue.replace(mailText, '$1@$2');
+    if (shown !== node.nodeValue) { node.nodeValue = shown; }
+  }
+  /* die echte mailto:-Adresse wird erst bei Interaktion gesetzt */
   [].forEach.call(d.querySelectorAll('a[data-mu]'), function (a) {
     var arm = function () { a.setAttribute('href', 'mailto:' + a.getAttribute('data-mu') + '@' + a.getAttribute('data-md')); };
     ['pointerenter', 'focus', 'touchstart'].forEach(function (ev) { a.addEventListener(ev, arm, { passive: true }); });

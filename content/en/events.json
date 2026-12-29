@@ -2,7 +2,7 @@
   "id": "events",
   "slug": "events",
   "title": "Events & Retreats | Yoga Momente Coburg",
-  "description": "Yoga in Advent, annual yoga retreat and special occasions such as a girls' day or hen party with Yoga Momente.",
+  "description": "Fragrant Time Out, annual yoga retreat and special occasions such as a girls' day or hen party with Yoga Momente.",
   "sections": [
     {
       "type": "hero",
@@ -16,11 +16,11 @@
       "items": [
         {
           "dow": "Sat",
-          "day": "5",
-          "month": "Dec 2026",
+          "day": "6",
+          "month": "Mar 2027",
           "time": "14:00–16:00",
-          "title": "Yoga in Advent: Fragrant Time Out",
-          "text": "Two hours of self-care before Christmas with gentle yoga, face yoga, breathwork and essential oils.",
+          "title": "Fragrant Time Out",
+          "text": "Two hours of self-care with gentle yoga, face yoga, breathwork and essential oils.",
           "href": "page:advent",
           "cta": "To the event",
           "facts": [

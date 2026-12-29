@@ -61,16 +61,20 @@
     },
     {
       "type": "cta",
-      "eyebrow": "Neu im Advent",
-      "title": "Yoga im Advent: Duftende Auszeit",
+      "eyebrow": "Neues Event",
+      "title": "Duftende Auszeit",
       "facts": [
         {
           "icon": "cal",
-          "label": "Samstag, 5. Dezember 2026"
+          "label": "Samstag, 6. März 2027"
         },
         {
           "icon": "pin",
           "label": "Rostscheune, Bamberg"
+        },
+        {
+          "icon": "clock",
+          "label": "Anmeldung bis 28.02."
         },
         {
           "icon": "coins",
@@ -78,7 +82,7 @@
           "price": true
         }
       ],
-      "text": "Zwei Stunden Selfcare in der Vorweihnachtszeit: sanftes Yoga, Gesichtsyoga, bewusste Atmung und ätherische Öle. Für alle Level.",
+      "text": "Zwei Stunden Selfcare für dich: sanftes Yoga, Gesichtsyoga, bewusste Atmung und ätherische Öle. Für alle Level.",
       "buttons": [
         {
           "label": "Zum Event & Anmeldung",

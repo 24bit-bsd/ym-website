@@ -1,14 +1,14 @@
 {
   "id": "advent",
-  "slug": "events/yoga-in-advent",
-  "title": "Yoga in Advent: Fragrant Time Out, 5 Dec 2026 | Yoga Momente",
-  "description": "Yoga in Advent on 5 December 2026 in Bamberg: two hours of self-care with gentle yoga, face yoga, breathwork and essential oils, €49.",
+  "slug": "events/fragrant-time-out",
+  "title": "Fragrant Time Out, 6 Mar 2027 | Yoga Momente",
+  "description": "Fragrant Time Out on 6 March 2027 in Bamberg: two hours of self-care with gentle yoga, face yoga, breathwork and essential oils, €49.",
   "sections": [
     {
       "type": "hero",
       "image": "assets/img/advent-steine.jpg",
-      "title": "Yoga in Advent",
-      "lead": "Fragrant time out: self-care before Christmas.",
+      "title": "Fragrant Time Out",
+      "lead": "Find your balance: self-care with yoga and essential oils.",
       "buttons": [
         {
           "label": "Sign up now",
@@ -24,7 +24,7 @@
       "facts": [
         {
           "icon": "cal",
-          "label": "Saturday, 5 December 2026"
+          "label": "Saturday, 6 March 2027"
         },
         {
           "icon": "clock",
@@ -39,7 +39,7 @@
     {
       "type": "text",
       "id": "auszeit",
-      "eyebrow": "Fragrant time out",
+      "eyebrow": "Your time out",
       "title": "Two hours just for you.",
       "paragraphs": [
         "Treat yourself to two hours of relaxation, mindfulness and well-being. With gentle yoga, relaxing face yoga, conscious breathing and the soothing scents of essential oils, you find calm, recharge and arrive fully with yourself.",
@@ -72,14 +72,14 @@
     {
       "type": "pricing",
       "id": "infos",
-      "title": "Your place in Advent",
+      "title": "Your place",
       "items": [
         {
-          "name": "Yoga in Advent: Fragrant Time Out",
+          "name": "Fragrant Time Out",
           "facts": [
             {
               "icon": "cal",
-              "label": "Sat, 5 December 2026"
+              "label": "Sat, 6 March 2027"
             },
             {
               "icon": "clock",
@@ -102,7 +102,7 @@
             "Suitable for all levels"
           ],
           "featured": true,
-          "badge": "Sign up by 30 Nov",
+          "badge": "Sign up by 28 Feb",
           "cta": {
             "label": "Sign up now",
             "href": "page:contact",

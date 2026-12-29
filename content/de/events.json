@@ -2,7 +2,7 @@
   "id": "events",
   "slug": "events",
   "title": "Events & Retreats | Yoga Momente Coburg",
-  "description": "Yoga im Advent, jährliches Yoga-Retreat und besondere Anlässe wie Freundinnen-Tag oder Junggesellinnenabschied mit Yoga Momente.",
+  "description": "Duftende Auszeit, jährliches Yoga-Retreat und besondere Anlässe wie Freundinnen-Tag oder Junggesellinnenabschied mit Yoga Momente.",
   "sections": [
     {
       "type": "hero",
@@ -16,11 +16,11 @@
       "items": [
         {
           "dow": "Sa",
-          "day": "5",
-          "month": "Dez 2026",
+          "day": "6",
+          "month": "März 2027",
           "time": "14:00–16:00",
-          "title": "Yoga im Advent: Duftende Auszeit",
-          "text": "Zwei Stunden Selfcare in der Vorweihnachtszeit mit sanftem Yoga, Gesichtsyoga, Atmung und ätherischen Ölen.",
+          "title": "Duftende Auszeit",
+          "text": "Zwei Stunden Selfcare mit sanftem Yoga, Gesichtsyoga, Atmung und ätherischen Ölen.",
           "href": "page:advent",
           "cta": "Zum Event",
           "facts": [

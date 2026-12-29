@@ -31,7 +31,7 @@
   "logo_width": 800,
   "logo_height": 384,
   "logo_icon": "assets/img/logo-icon.png",
-  "map_url": "https://maps.app.goo.gl/yyY74geSsFeiTy5s7",
+  "map_url": "https://maps.app.goo.gl/tTkievC5z67RBkjF6",
   "map_image": "",
   "team_profiles": "staging",
   "theme": {
@@ -104,6 +104,14 @@
     }
   },
   "redirects": [
+    {
+      "from": "^events/yoga-im-advent/?$",
+      "to": "/events/duftende-auszeit"
+    },
+    {
+      "from": "^en/events/yoga-in-advent/?$",
+      "to": "/en/events/fragrant-time-out"
+    },
     {
       "from": "^events/yoga-retreat-rottal/?$",
       "to": "/events"

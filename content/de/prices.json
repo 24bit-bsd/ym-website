@@ -13,7 +13,7 @@
       "type": "pricing",
       "id": "kurspreise",
       "title": "Preise",
-      "footnote": "Alle Preise brutto inkl. gesetzlicher Umsatzsteuer und pro Person.",
+      "footnote": "Alle Preise pro Person. Gemäß § 19 UStG wird keine Umsatzsteuer erhoben.",
       "items": [
         {
           "name": "Personal Yoga mit Susanne",

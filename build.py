@@ -899,7 +899,7 @@ def r_pricing(ctx, sec):
         cards += f'<li class="card plan{" plan--featured" if feat else ""}" data-reveal style="--i:{i}">{badge}<div class="plan-body">{body}</div>{cta}</li>'
     foot = f'<p class="plans-foot" data-reveal>{rich(sec["footnote"])}</p>' if sec.get("footnote") else ""
     pcta = f'<div class="plans-cta" data-reveal>{buttons(ctx, sec["buttons"], "btn-row btn-row--center")}</div>' if sec.get("buttons") else ""
-    return wrap(sec, head(sec) + f'<ul class="plans plans--{len(sec["items"])}">{cards}</ul>' + pcta + foot, "section--pricing")
+    return wrap(sec, head(sec) + f'<ul class="plans plans--{len(sec["items"])}">{cards}</ul>' + foot + pcta, "section--pricing")
 
 
 def posts_for(ctx, limit=None, category=None):
