@@ -70,6 +70,27 @@
     },
     {
       "type": "text",
+      "id": "wellpass",
+      "eyebrow": "EGYM Wellpass",
+      "title": "Mit Wellpass auf die Matte.",
+      "paragraphs": [
+        "Du hast EGYM Wellpass über deinen Arbeitgeber?\nDann kannst du bei Yoga Momente in Coburg mitmachen. So startest du:"
+      ],
+      "list": [
+        "Melde dich vor deiner ersten Stunde kurz an.",
+        "Checke vor der Stunde mit Wellpass ein.",
+        "Komm in bequemer Kleidung auf die Matte."
+      ],
+      "buttons": [
+        {
+          "label": "Erste Stunde anmelden",
+          "href": "page:contact?thema=kurse",
+          "style": "primary"
+        }
+      ]
+    },
+    {
+      "type": "text",
       "id": "ablauf",
       "eyebrow": "So laufen die Stunden",
       "title": "Abwechslungsreich und für alle.",

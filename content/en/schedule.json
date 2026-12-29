@@ -70,6 +70,27 @@
     },
     {
       "type": "text",
+      "id": "wellpass",
+      "eyebrow": "EGYM Wellpass",
+      "title": "Join with Wellpass.",
+      "paragraphs": [
+        "Do you have EGYM Wellpass through your employer?\nThen you can join Yoga Momente in Coburg. How to start:"
+      ],
+      "list": [
+        "Get in touch briefly before your first class.",
+        "Check in with Wellpass before the class.",
+        "Come to the mat in comfortable clothes."
+      ],
+      "buttons": [
+        {
+          "label": "Sign up for your first class",
+          "href": "page:contact?thema=kurse",
+          "style": "primary"
+        }
+      ]
+    },
+    {
+      "type": "text",
       "id": "ablauf",
       "eyebrow": "How the classes work",
       "title": "Varied and for everyone.",
