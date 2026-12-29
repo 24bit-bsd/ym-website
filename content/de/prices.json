@@ -162,7 +162,7 @@
       "buttons": [
         {
           "label": "Anfrage senden",
-          "href": "mailto:flow@momente.yoga",
+          "href": "page:contact?thema=retreat",
           "style": "primary"
         }
       ]

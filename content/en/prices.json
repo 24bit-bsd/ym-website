@@ -162,7 +162,7 @@
       "buttons": [
         {
           "label": "Send an inquiry",
-          "href": "mailto:flow@momente.yoga",
+          "href": "page:contact?thema=retreat",
           "style": "primary"
         }
       ]

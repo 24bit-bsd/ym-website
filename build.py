@@ -261,6 +261,8 @@ class Ctx:
             query = "?" + query
         if (self.lang, ref) not in self.site.pages:
             raise KeyError(f"Unbekannte Seite '{ref}' in {self.lang} (Link '{h}')")
+        if "thema=" in query and not anchor:
+            anchor = "#anfrage"  # mit Vorauswahl direkt zum Formular springen
         return self.page_url(self.lang, ref) + query + anchor
 
     def link_attrs(self, h):
@@ -1061,7 +1063,7 @@ def r_contact(ctx, sec):
   <p class="form-status" role="status" aria-live="polite"></p>
 </form>"""
     bento = f'<div class="bento bento--row"><ul class="tiles" data-reveal>{tiles}</ul>{mp}</div>'
-    card = (f'<div class="card contact-form" data-reveal><h2 class="h3 form-title">{esc(f["title"])}</h2>{form}'
+    card = (f'<div class="card contact-form" id="anfrage" data-reveal><h2 class="h3 form-title">{esc(f["title"])}</h2>{form}'
             f'<div class="form-success" tabindex="-1" hidden><span class="form-success-ic" aria-hidden="true">{icon("check", "i")}</span>'
             f'<h2 class="form-success-title">{T(f["okTitle"])}</h2><p class="form-success-text">{T(f["okText"])}</p>'
             f'<button type="button" class="btn btn-primary form-again">{T(f["okAgain"])}</button></div></div>')

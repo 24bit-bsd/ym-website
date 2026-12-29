@@ -129,7 +129,7 @@
         "buttons": [
           {
             "label": "Ölpröbchen anfragen",
-            "href": "mailto:flow@momente.yoga",
+            "href": "page:contact?thema=oele",
             "style": "primary"
           }
         ]
