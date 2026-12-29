@@ -1477,3 +1477,6 @@ body.no-scroll { overflow: hidden; }
 @keyframes form-pop { from { transform: scale(.5); opacity: 0; } to { transform: scale(1); opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .form-success-ic { animation: none; } }
 .form-success-text { white-space: pre-line; }
+.sf-badge { display: block; width: 104px; height: auto; margin-top: 22px; border-radius: 12px; box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22); }
+/* Wellpass-Grafik auf der Firmenseite: unbeschnitten, mit den Rundungen des Originals */
+#wellpass .text-fig img { width: 100%; max-width: 420px; height: auto; aspect-ratio: 642 / 693; margin-inline: auto; border-radius: 20px; }

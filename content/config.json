@@ -31,6 +31,14 @@
   "logo_width": 800,
   "logo_height": 384,
   "logo_icon": "assets/img/logo-icon.png",
+  "partner_badges": [
+    {
+      "image": "assets/img/wellpass-partner.jpg",
+      "alt": "Wellpass Partner",
+      "width": 300,
+      "height": 436
+    }
+  ],
   "map_url": "https://maps.app.goo.gl/tTkievC5z67RBkjF6",
   "map_image": "",
   "team_profiles": "staging",

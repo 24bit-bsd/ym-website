@@ -635,6 +635,8 @@ def r_text(ctx, sec):
     elif sec.get("image") and prose:
         cut = " text-fig--cutout" if sec.get("imageStyle") == "cutout" else ""
         fig = f'<figure class="text-fig{cut}" data-reveal><img src="{esc(ctx.asset(sec["image"], False))}" alt="{esc(sec.get("imageAlt", ""))}" loading="lazy" width="1100" height="825"></figure>'
+        if sec.get("imageStyle") == "panel":  # hohe Grafik: Button bleibt beim Text statt unter der Spalte
+            prose, btns = prose + btns, ""
         left = prose + tiles_html  # Icon-Boxen (falls vorhanden) direkt unter dem Text, in der linken Spalte
         tiles_html = ""
         prose = f'<div class="text-split"><div class="text-left">{left}</div>{fig}</div>'
@@ -1383,6 +1385,10 @@ def footer(ctx):
     legal = ((f'<li><a href="{esc(ctx.href("page:terms"))}">{T(ft["terms"])}</a></li>' if ft.get("terms") else "")
              + f'<li><a href="{esc(ctx.href("page:privacy"))}">{T(ft["privacy"])}</a></li>'
              + f'<li><a href="{esc(ctx.href("page:imprint"))}">{T(ft["imprint"])}</a></li>')
+    partners = "".join(  # Partner-Siegel aus config.json ("partner_badges": [{image, alt, width, height}])
+        f'<img class="sf-badge" src="{esc(ctx.asset(p["image"]))}" alt="{esc(p["alt"])}" title="{esc(p["alt"])}" '
+        f'width="{int(p["width"])}" height="{int(p["height"])}" loading="lazy" decoding="async">'
+        for p in cfg.get("partner_badges", []))
     wave = '<svg class="sf-wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 C200 0 420 90 720 46 S1230 4 1440 52 V0 H0 Z"/></svg>'
     return f"""<footer class="site-footer site-footer--yoga">
   {wave}
@@ -1396,7 +1402,7 @@ def footer(ctx):
       <nav class="sf-col" aria-label="{esc(ft['areasTitle'])}"><h2 class="sf-h">{esc(ft['areasTitle'])}</h2><ul>{areas}</ul></nav>
       <div class="sf-col"><h2 class="sf-h">{T(ft['contactTitle'])}</h2>
         <address class="sf-addr">{esc(cfg["street"])}<br>D-{esc(cfg["zip"])} {esc(cfg["city"])}<br><a href="tel:{tel}">{esc(cfg["phone"])}</a><br>{mailto}</address></div>
-      <div class="sf-col"><h2 class="sf-h">{T(ft.get('socialTitle', ''))}</h2><ul>{legal}</ul></div>
+      <div class="sf-col"><h2 class="sf-h">{T(ft.get('socialTitle', ''))}</h2><ul>{legal}</ul>{partners}</div>
     </div>
     <div class="sf-bottom"><p>{copyright_}</p>{lang_switch(ctx, "lang lang--foot")}</div>
   </div>

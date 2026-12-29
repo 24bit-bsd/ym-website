@@ -82,6 +82,26 @@
       ]
     },
     {
+      "type": "text",
+      "id": "wellpass",
+      "eyebrow": "Firmenfitness",
+      "title": "Partner von EGYM Wellpass.",
+      "paragraphs": [
+        "Yoga Momente ist Firmenfitness-Partner von EGYM Wellpass.",
+        "Ihr Unternehmen bietet Wellpass an? Dann sprechen Sie mich an, und wir klären gemeinsam, wie Ihr Team mitmachen kann."
+      ],
+      "buttons": [
+        {
+          "label": "Anfrage zu Wellpass",
+          "href": "page:contact?thema=firma",
+          "style": "primary"
+        }
+      ],
+      "image": "assets/img/wellpass-firmenfitness.png",
+      "imageStyle": "panel",
+      "imageAlt": "Wir sind Firmenfitness Partner von EGYM Wellpass"
+    },
+    {
       "type": "cta",
       "title": "Ich freue mich auf Ihren Anruf oder Ihre Anfrage per E-Mail.",
       "buttons": [

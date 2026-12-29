@@ -82,6 +82,26 @@
       ]
     },
     {
+      "type": "text",
+      "id": "wellpass",
+      "eyebrow": "Corporate fitness",
+      "title": "Partner of EGYM Wellpass.",
+      "paragraphs": [
+        "Yoga Momente is a corporate fitness partner of EGYM Wellpass.",
+        "Does your company offer Wellpass? Get in touch and we will clarify together how your team can take part."
+      ],
+      "buttons": [
+        {
+          "label": "Ask about Wellpass",
+          "href": "page:contact?thema=firma",
+          "style": "primary"
+        }
+      ],
+      "image": "assets/img/wellpass-firmenfitness.png",
+      "imageStyle": "panel",
+      "imageAlt": "We are a corporate fitness partner of EGYM Wellpass (graphic in German)"
+    },
+    {
       "type": "cta",
       "title": "I look forward to your call or your inquiry by email.",
       "buttons": [
