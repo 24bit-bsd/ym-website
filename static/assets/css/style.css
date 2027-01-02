@@ -1481,3 +1481,9 @@ body.no-scroll { overflow: hidden; }
 /* Wellpass-Grafik auf der Firmenseite: unbeschnitten, mit den Rundungen des Originals */
 #wellpass .text-fig img { width: 100%; max-width: 420px; height: auto; aspect-ratio: 642 / 693; margin-inline: auto; border-radius: 20px; }
 #wellpass .prose p { white-space: pre-line; }
+
+/* Lange Wörter in Überschriften dürfen die Boxen nicht sprengen (schmale Displays) */
+h1, h2, h3, h4, .h2 { hyphens: auto; -webkit-hyphens: auto; overflow-wrap: anywhere; min-width: 0; max-width: 100%; }
+.cta-panel--aside { grid-template-columns: minmax(0, 1fr); }
+.field-row, .field { min-width: 0; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 560px) { .field-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
